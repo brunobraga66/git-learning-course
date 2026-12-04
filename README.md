@@ -4,8 +4,8 @@
 
 **From fundamentals to practical engineering projects.**
 
-![Exercises](https://img.shields.io/badge/Exercises-44-F05032?style=for-the-badge)
-![Modules](https://img.shields.io/badge/Modules-09-475569?style=for-the-badge)
+![Exercises](https://img.shields.io/badge/Exercises-100-F05032?style=for-the-badge)
+![Modules](https://img.shields.io/badge/Modules-13-475569?style=for-the-badge)
 
 [🗺️ Roadmap](#-course-roadmap) · [📂 Exercises](#-exercise-index)
 
@@ -28,6 +28,10 @@ I want to become a better developer through hands-on practice, connecting Git & 
 | [Professional Workflows](./exercises/07_Professional_Workflows/) | 32–36 |
 | [GitHub Collaboration](./exercises/08_GitHub_Collaboration/) | 37–40 |
 | [Projects](./exercises/09_Projects/) | 41–44 |
+| [Advanced Git Workflows](./exercises/10_Advanced_Git_Workflows/) | 45–60 |
+| [Quality and Recovery](./exercises/11_Quality_and_Recovery/) | 61–75 |
+| [Collaboration and Resources](./exercises/12_Collaboration_and_Resources/) | 76–90 |
+| [Full Projects](./exercises/13_Full_Projects/) | 91–100 |
 
 ## 💻 Getting started
 
@@ -137,6 +141,90 @@ Install Git. Create a separate disposable repository for experiments; do not per
 - [44 — Portfolio](./exercises/09_Projects/ex44.md)
 
 </details>
+
+<details>
+<summary>10 · Advanced Git Workflows</summary>
+
+- [45 — Compare revisions](./exercises/10_Advanced_Git_Workflows/ex45.md)
+- [46 — Path history](./exercises/10_Advanced_Git_Workflows/ex46.md)
+- [47 — Blame](./exercises/10_Advanced_Git_Workflows/ex47.md)
+- [48 — Rename history](./exercises/10_Advanced_Git_Workflows/ex48.md)
+- [49 — Amend](./exercises/10_Advanced_Git_Workflows/ex49.md)
+- [50 — Interactive rebase plan](./exercises/10_Advanced_Git_Workflows/ex50.md)
+- [51 — Autosquash](./exercises/10_Advanced_Git_Workflows/ex51.md)
+- [52 — Range diff](./exercises/10_Advanced_Git_Workflows/ex52.md)
+- [53 — Worktrees](./exercises/10_Advanced_Git_Workflows/ex53.md)
+- [54 — Restore from revision](./exercises/10_Advanced_Git_Workflows/ex54.md)
+- [55 — Patch export](./exercises/10_Advanced_Git_Workflows/ex55.md)
+- [56 — Merge strategy](./exercises/10_Advanced_Git_Workflows/ex56.md)
+- [57 — Conflict markers](./exercises/10_Advanced_Git_Workflows/ex57.md)
+- [58 — Submodule lab](./exercises/10_Advanced_Git_Workflows/ex58.md)
+- [59 — Shallow clone](./exercises/10_Advanced_Git_Workflows/ex59.md)
+- [60 — Sparse checkout](./exercises/10_Advanced_Git_Workflows/ex60.md)
+
+</details>
+
+<details>
+<summary>11 · Quality and Recovery</summary>
+
+- [61 — Pre-commit review](./exercises/11_Quality_and_Recovery/ex61.md)
+- [62 — Secret prevention](./exercises/11_Quality_and_Recovery/ex62.md)
+- [63 — Attributes](./exercises/11_Quality_and_Recovery/ex63.md)
+- [64 — Ignore exceptions](./exercises/11_Quality_and_Recovery/ex64.md)
+- [65 — Commit scope](./exercises/11_Quality_and_Recovery/ex65.md)
+- [66 — Revert merge plan](./exercises/11_Quality_and_Recovery/ex66.md)
+- [67 — Recover staged file](./exercises/11_Quality_and_Recovery/ex67.md)
+- [68 — Reflog recovery](./exercises/11_Quality_and_Recovery/ex68.md)
+- [69 — Bisect automation](./exercises/11_Quality_and_Recovery/ex69.md)
+- [70 — Conflict regression](./exercises/11_Quality_and_Recovery/ex70.md)
+- [71 — Hook lab](./exercises/11_Quality_and_Recovery/ex71.md)
+- [72 — Archive](./exercises/11_Quality_and_Recovery/ex72.md)
+- [73 — Integrity check](./exercises/11_Quality_and_Recovery/ex73.md)
+- [74 — Remote safety](./exercises/11_Quality_and_Recovery/ex74.md)
+- [75 — Recovery checklist](./exercises/11_Quality_and_Recovery/ex75.md)
+
+</details>
+
+<details>
+<summary>12 · Collaboration and Resources</summary>
+
+- [76 — Starter repository](./exercises/12_Collaboration_and_Resources/ex76.md)
+- [77 — Issue report](./exercises/12_Collaboration_and_Resources/ex77.md)
+- [78 — Feature request](./exercises/12_Collaboration_and_Resources/ex78.md)
+- [79 — PR template](./exercises/12_Collaboration_and_Resources/ex79.md)
+- [80 — Changelog](./exercises/12_Collaboration_and_Resources/ex80.md)
+- [81 — CSV change review](./exercises/12_Collaboration_and_Resources/ex81.md)
+- [82 — Merge simulation](./exercises/12_Collaboration_and_Resources/ex82.md)
+- [83 — Conflict simulation](./exercises/12_Collaboration_and_Resources/ex83.md)
+- [84 — Review notes](./exercises/12_Collaboration_and_Resources/ex84.md)
+- [85 — CI draft](./exercises/12_Collaboration_and_Resources/ex85.md)
+- [86 — Release tag](./exercises/12_Collaboration_and_Resources/ex86.md)
+- [87 — Release archive](./exercises/12_Collaboration_and_Resources/ex87.md)
+- [88 — Documentation links](./exercises/12_Collaboration_and_Resources/ex88.md)
+- [89 — Contribution guide](./exercises/12_Collaboration_and_Resources/ex89.md)
+- [90 — Repository audit](./exercises/12_Collaboration_and_Resources/ex90.md)
+
+</details>
+
+<details>
+<summary>13 · Full Projects</summary>
+
+- [91 — Feature delivery workflow](./exercises/13_Full_Projects/ex91.md)
+- [92 — Collaborative lab](./exercises/13_Full_Projects/ex92.md)
+- [93 — Release workflow](./exercises/13_Full_Projects/ex93.md)
+- [94 — Bug recovery project](./exercises/13_Full_Projects/ex94.md)
+- [95 — Documentation workflow](./exercises/13_Full_Projects/ex95.md)
+- [96 — Data versioning lab](./exercises/13_Full_Projects/ex96.md)
+- [97 — CI practice](./exercises/13_Full_Projects/ex97.md)
+- [98 — Branch recovery lab](./exercises/13_Full_Projects/ex98.md)
+- [99 — Repository quality audit](./exercises/13_Full_Projects/ex99.md)
+- [100 — Portfolio workflow toolkit](./exercises/13_Full_Projects/ex100.md)
+
+</details>
+
+## 📦 Resources
+
+[Sample input files and templates](./resources/) are provided for practical labs. Copy them before editing. The final chapter (91–100) contains complete projects with deliverables and acceptance checks.
 
 ## 🌐 My learning series
 
