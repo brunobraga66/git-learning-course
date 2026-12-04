@@ -1,0 +1,158 @@
+<div align="center">
+
+# 🌿 Git & GitHub Learning Course
+
+**From fundamentals to practical engineering projects.**
+
+![Exercises](https://img.shields.io/badge/Exercises-44-F05032?style=for-the-badge)
+![Modules](https://img.shields.io/badge/Modules-09-475569?style=for-the-badge)
+
+[🗺️ Roadmap](#-course-roadmap) · [📂 Exercises](#-exercise-index)
+
+</div>
+
+## 👋 Why I built this
+
+I want to become a better developer through hands-on practice, connecting Git & GitHub to reliable development workflows and practical engineering. All industrial examples use fictional data.
+
+## 🗺️ Course roadmap
+
+| Module | Exercises |
+| :--- | :---: |
+| [Fundamentals](./exercises/01_Fundamentals/) | 01–06 |
+| [Working Tree and Index](./exercises/02_Working_Tree_and_Index/) | 07–11 |
+| [Branches](./exercises/03_Branches/) | 12–16 |
+| [Merging and Conflicts](./exercises/04_Merging_and_Conflicts/) | 17–21 |
+| [Remotes](./exercises/05_Remotes/) | 22–26 |
+| [History and Recovery](./exercises/06_History_and_Recovery/) | 27–31 |
+| [Professional Workflows](./exercises/07_Professional_Workflows/) | 32–36 |
+| [GitHub Collaboration](./exercises/08_GitHub_Collaboration/) | 37–40 |
+| [Projects](./exercises/09_Projects/) | 41–44 |
+
+## 💻 Getting started
+
+Install Git. Create a separate disposable repository for experiments; do not perform recovery or history-rewriting exercises in your learning-course repositories. Record commands and outcomes in the matching Markdown solution file.
+
+## 📁 Repository structure
+
+- `exercises/` — original statements and hints.
+- `solutions/` — working copies for independent implementations.
+
+## 📂 Exercise index
+
+<details>
+<summary>01 · Fundamentals</summary>
+
+- [01 — Version](./exercises/01_Fundamentals/ex01.md)
+- [02 — Initialize](./exercises/01_Fundamentals/ex02.md)
+- [03 — Identity](./exercises/01_Fundamentals/ex03.md)
+- [04 — Status](./exercises/01_Fundamentals/ex04.md)
+- [05 — Commit](./exercises/01_Fundamentals/ex05.md)
+- [06 — History](./exercises/01_Fundamentals/ex06.md)
+
+</details>
+
+<details>
+<summary>02 · Working Tree and Index</summary>
+
+- [07 — Diff](./exercises/02_Working_Tree_and_Index/ex07.md)
+- [08 — Staged diff](./exercises/02_Working_Tree_and_Index/ex08.md)
+- [09 — Unstage](./exercises/02_Working_Tree_and_Index/ex09.md)
+- [10 — Ignore](./exercises/02_Working_Tree_and_Index/ex10.md)
+- [11 — Selective staging](./exercises/02_Working_Tree_and_Index/ex11.md)
+
+</details>
+
+<details>
+<summary>03 · Branches</summary>
+
+- [12 — Create](./exercises/03_Branches/ex12.md)
+- [13 — Commit](./exercises/03_Branches/ex13.md)
+- [14 — Switch](./exercises/03_Branches/ex14.md)
+- [15 — Fast-forward](./exercises/03_Branches/ex15.md)
+- [16 — Delete](./exercises/03_Branches/ex16.md)
+
+</details>
+
+<details>
+<summary>04 · Merging and Conflicts</summary>
+
+- [17 — Divergence](./exercises/04_Merging_and_Conflicts/ex17.md)
+- [18 — Merge commit](./exercises/04_Merging_and_Conflicts/ex18.md)
+- [19 — Conflict](./exercises/04_Merging_and_Conflicts/ex19.md)
+- [20 — Resolve](./exercises/04_Merging_and_Conflicts/ex20.md)
+- [21 — Abort](./exercises/04_Merging_and_Conflicts/ex21.md)
+
+</details>
+
+<details>
+<summary>05 · Remotes</summary>
+
+- [22 — Bare remote](./exercises/05_Remotes/ex22.md)
+- [23 — Push](./exercises/05_Remotes/ex23.md)
+- [24 — Clone](./exercises/05_Remotes/ex24.md)
+- [25 — Fetch](./exercises/05_Remotes/ex25.md)
+- [26 — Pull](./exercises/05_Remotes/ex26.md)
+
+</details>
+
+<details>
+<summary>06 · History and Recovery</summary>
+
+- [27 — Revert](./exercises/06_History_and_Recovery/ex27.md)
+- [28 — Restore](./exercises/06_History_and_Recovery/ex28.md)
+- [29 — Stash](./exercises/06_History_and_Recovery/ex29.md)
+- [30 — Reflog](./exercises/06_History_and_Recovery/ex30.md)
+- [31 — Cherry-pick](./exercises/06_History_and_Recovery/ex31.md)
+
+</details>
+
+<details>
+<summary>07 · Professional Workflows</summary>
+
+- [32 — Messages](./exercises/07_Professional_Workflows/ex32.md)
+- [33 — Tags](./exercises/07_Professional_Workflows/ex33.md)
+- [34 — Rebase](./exercises/07_Professional_Workflows/ex34.md)
+- [35 — Bisect](./exercises/07_Professional_Workflows/ex35.md)
+- [36 — Review](./exercises/07_Professional_Workflows/ex36.md)
+
+</details>
+
+<details>
+<summary>08 · GitHub Collaboration</summary>
+
+- [37 — README](./exercises/08_GitHub_Collaboration/ex37.md)
+- [38 — Pull request](./exercises/08_GitHub_Collaboration/ex38.md)
+- [39 — Issues](./exercises/08_GitHub_Collaboration/ex39.md)
+- [40 — CI](./exercises/08_GitHub_Collaboration/ex40.md)
+
+</details>
+
+<details>
+<summary>09 · Projects</summary>
+
+- [41 — Feature workflow](./exercises/09_Projects/ex41.md)
+- [42 — Release](./exercises/09_Projects/ex42.md)
+- [43 — Recovery](./exercises/09_Projects/ex43.md)
+- [44 — Portfolio](./exercises/09_Projects/ex44.md)
+
+</details>
+
+## 🌐 My learning series
+
+- [🐍 Python](https://github.com/brunoraga/python-learning-course)
+- [💜 C#](https://github.com/brunoraga/csharp-learning-course)
+- [🦀 Rust](https://github.com/brunoraga/rust-learning-course)
+- [🗃️ SQL](https://github.com/brunoraga/sql-learning-course)
+- [🐘 PostgreSQL](https://github.com/brunoraga/postgresql-learning-course)
+- [🏭 Structured Text](https://github.com/brunoraga/structured-text-learning-course)
+- [🔌 C](https://github.com/brunoraga/c-learning-course)
+- [🧠 Algorithms & Data Structures](https://github.com/brunoraga/algorithms-and-data-structures-learning-course)
+- [⚙️ C++](https://github.com/brunoraga/cpp-learning-course)
+- [🐧 Linux & Bash](https://github.com/brunoraga/linux-bash-learning-course)
+- [🐳 Docker](https://github.com/brunoraga/docker-learning-course)
+- 🌿 Git & GitHub — **You are here**
+
+---
+
+**Learn. Build. Test. Improve. Repeat.**
